@@ -10,4 +10,4 @@ Tämä on harjoitustyön etusivu
 
 * GitHub/Slack: santerikasvi
 * Versionumero: 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
