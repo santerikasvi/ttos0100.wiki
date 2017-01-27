@@ -59,6 +59,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 [Sidosryhmä- ja asiakaspolkusivu.](Sidosryhmät ja asiakaspolku)
+
 [Profiilikuvaussivu.](Profiilikuvaukset)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
