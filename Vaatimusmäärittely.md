@@ -4,9 +4,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
+* [Sidosryhmät, asiakaspolku ja profiilikuvaukset](Sidosryhmät, asiakaspolku ja profiilikuvaukset)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
@@ -56,7 +54,7 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Sidosryhmät, asiakaspolku ja profiilikuvaukset
 
 [Sidosryhmä- ja asiakaspolkusivu.](Sidosryhmät ja asiakaspolku)
 
