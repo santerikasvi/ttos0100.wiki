@@ -8,9 +8,9 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-Sidosryhmäkuva (eli stakeholder map) tässä tapauksessa sisältää työhon liittyvät tärkeimmät henkilöt ja niiden vaikutukset työhön.
+Sidosryhmäkuva (eli stakeholder map) sisältää työhon liittyvät tärkeimmät henkilöt ja niiden vaikutukset työhön.
 
-![](img/Stakeholder_Map.png)
+![](https://github.com/santerikasvi/ttos0100/blob/master/img/Stakeholder_Map.png?raw=true)
 
 ## Asiakaspolku (Customer Journey)
 
