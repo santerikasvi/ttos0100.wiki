@@ -17,9 +17,6 @@
 
 ## Johdatus
 
-Lorems ipsums jargon jargon.
-
-
 ### Palvelukuvaus
 
 ### Vaatimusmäärittelytyön tilaaja
