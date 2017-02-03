@@ -1,6 +1,3 @@
-# Vaatimusmäärittely
-
-
 ## Sisällysluettelo
 
 * [Asiakastarina](#asiakastarina)
@@ -24,6 +21,8 @@
 ### Vaatimusmäärittelyn toimittaja
 
 ## Asiakastarina
+
+Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (tyyliin versio 0.99999), joten hän haluaa saada sen arvioitua. Pentti kirjautuu opinnäytetyöarviointijärjestelmään, ja uploadaa työnsä. Työstä lähetetään uniikit kopiot jokaiselle työn arvioijalle, jotka käyvät työn läpi ja antavat oman arvosanansa. Antamat arvosanat painotetaan ja niistä otetaan keskiarvo.
 
 ## Sidosryhmät, asiakaspolku ja profiilikuvaukset
 
