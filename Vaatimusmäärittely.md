@@ -36,15 +36,13 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (tyyliin versio 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
+| Tunnus | Kuvaus | Vastuullinen |
+|:-------|--------|-------------:|
+| VAA001 | Järjestelmään täytyy pystyä kirjautumaan koulun/koululta saaduilla tunnuksilla | |
+| VAA002 | Eri tunnuksilla on eri käyttörajoitukset | |
+| VAA003 | | |
+
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
-### Suorituskyky? (Performance)
-
-### Luotettavuus?
-
-### Tietoturva?
-
-### Käytettävyys
 
 ## Palvelu MockUp-prototyyppi
 
