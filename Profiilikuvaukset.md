@@ -20,6 +20,8 @@ Opinnäytetyön tilaaja
 
 #Aapo Arvostelija
 
+![](https://github.com/santerikasvi/ttos0100/blob/master/img/Arvioija.png?raw=true)
+
 Aapo on 25-vuotias opiskelija JAMKissa. Hänen opiskelijatoverinsa ovat kirjoittamassa opinnäytetöitään.
 
 ## Ryhmä
