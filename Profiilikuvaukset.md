@@ -12,7 +12,7 @@ Opinnäytetyön kirjoittaja
 
 ![](https://github.com/santerikasvi/ttos0100/blob/master/img/Ty%C3%B6n_tilaaja.png?raw=true)
 
-Tommi on 37-vuotias projektipäällikkö suuressa yrityksessä. Hänen ryhmäänsä kuuluu usein harjoittelevia opiskelijoita, jotka ovat miltei saaneet opintonsa valmiiksi. Tommi on työssään kiireinen, joten hän haluaa mahdollise opinnäytetyön arvioitua mahdollisimman nopeasti.
+Tommi on 37-vuotias projektipäällikkö suuressa yrityksessä. Hänen ryhmäänsä kuuluu usein harjoittelevia opiskelijoita, jotka ovat miltei saaneet opintonsa valmiiksi. Tommi on työssään kiireinen, joten hän haluaa mahdolliset opinnäytetyöt arvioitua mahdollisimman nopeasti.
 
 ## Ryhmä
 
