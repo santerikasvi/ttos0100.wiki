@@ -4,4 +4,4 @@
 
 ## Asiakaspolku (Customer Journey)
 
-![](https://github.com/santerikasvi/ttos0100/blob/master/img/Stakeholder_Map.png)
+![](https://github.com/santerikasvi/ttos0100/blob/master/img/Customer_Journey.png)
