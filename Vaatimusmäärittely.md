@@ -40,7 +40,8 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (tyyliin versio 
 |:-------|--------|-------------:|
 | VAA001 | Järjestelmään täytyy pystyä kirjautumaan koulun/koululta saaduilla tunnuksilla | |
 | VAA002 | Eri tunnuksilla on eri käyttörajoitukset | |
-| VAA003 | | |
+| VAA003 | Itselleen asetettuja töitä voidaan tarkastella | |
+| VAA004 |  | |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
