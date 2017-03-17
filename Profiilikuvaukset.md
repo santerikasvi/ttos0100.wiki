@@ -1,29 +1,29 @@
-#Oona Opiskelija
+## Oona Opiskelija
 
 ![](https://github.com/santerikasvi/ttos0100/blob/master/img/Opiskelija.png?raw=true)
 
 Oona on 26-vuotias opiskelija JAMKissa. Hän opiskelee restonomiksi, joten hän kirjoittaa opinnäytetyön aiheeseen liittyen. Oonalla ei ole paljoa motivaatiota koulunkäyntiä kohtaan, joten mitä vähemmän hänen tarvitsee tehdä koulun eteen, sen parempi.
 
-## Ryhmä
+### Ryhmä
 
 Opinnäytetyön kirjoittaja
 
-#Tommi Työnantaja
+## Tommi Työnantaja
 
 ![](https://github.com/santerikasvi/ttos0100/blob/master/img/Ty%C3%B6n_tilaaja.png?raw=true)
 
 Tommi on 37-vuotias projektipäällikkö suuressa yrityksessä. Hänen ryhmäänsä kuuluu usein harjoittelevia opiskelijoita, jotka ovat miltei saaneet opintonsa valmiiksi. Tommi on työssään kiireinen, joten hän haluaa mahdolliset opinnäytetyöt arvioitua mahdollisimman nopeasti.
 
-## Ryhmä
+### Ryhmä
 
 Opinnäytetyön tilaaja
 
-#Aapo Arvostelija
+## Aapo Arvostelija
 
 ![](https://github.com/santerikasvi/ttos0100/blob/master/img/Arvioija.png?raw=true)
 
 Aapo on 25-vuotias opiskelija JAMKissa. Hänen opiskelijatoverinsa ovat kirjoittamassa opinnäytetöitään. Aapollla on tapana tehdä jäynää kavereilleen.
 
-## Ryhmä
+### Ryhmä
 
 Mahdollinen vertaisarvioija.
