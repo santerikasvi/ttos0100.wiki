@@ -1,7 +1,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät, asiakaspolku ja profiilikuvaukset](#sidosryhmät, asiakaspolku ja profiilikuvaukset)
+* [Sidosryhmät, asiakaspolku ja profiilikuvaukset](#sidosryhmät-asiakaspolku-ja-profiilikuvaukset)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
@@ -26,7 +26,7 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (tyyliin versio 
 
 ## Sidosryhmät, asiakaspolku ja profiilikuvaukset
 
-[Sidosryhmä- ja asiakaspolkusivu.](Sidosryhmät ja asiakaspolku)
+[Sidosryhmä- ja asiakaspolkusivu.](Sidosryhmät-ja-asiakaspolku)
 
 [Profiilikuvaussivu.](Profiilikuvaukset)
 
