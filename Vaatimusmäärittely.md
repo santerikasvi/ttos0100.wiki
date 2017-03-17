@@ -14,15 +14,29 @@
 
 ## Johdatus
 
+Tämä dokumentti kuvaa opinnäytetyöarviointijärjestelmäpalvelua. Dokumentin tarkoitus on kuvata palvelua tarpeeksi hyvin, jotta siitä voidaan luoda oikea implementti.
+
 ### Palvelukuvaus
+
+Palvelun tarkoitus on sallia opinnäytetöiden elektroninen arviointi sekä siihen littyvien vaatimuksien saavuttaminen ja helpottaminen.
+
+Palvelun käyttö tapahtuu verkossa. Palvelu on eniten käytössä vasta silloin, kun opiskelijan kirjoittama opinnäytetyö on arviointivaiheessa.
+
+Palvelun käyttö alkaa silloin, kun opiskelijalle määrätään arvioijat. Palveluun merkataan opiskelijaa vastaavat arvioijat sekä muut mahdolliset työhön liittyvät henkilöt. Kun opiskelija lähettää työnsä palveluun, se annetaan saataville jokaiselle arvioijalle. Tässä vaiheessa opiskelijan tarvitsee vain odottaa lopullista arvosanaa.
+
+Palvelun suurin hyöty on sen nykyaikaisuus. Se sijaitsee kokonaan verkossa, eikä vaadi prosessin aikana yhtään paperityötä.
 
 ### Vaatimusmäärittelytyön tilaaja
 
+Karo Saharinen.
+
 ### Vaatimusmäärittelyn toimittaja
+
+Santeri Kasvi.
 
 ## Asiakastarina
 
-Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (tyyliin versio 0.99999), joten hän haluaa saada sen arvioitua. Pentti kirjautuu opinnäytetyöarviointijärjestelmään, ja uploadaa työnsä. Työstä lähetetään uniikit kopiot jokaiselle työn arvioijalle, jotka käyvät työn läpi ja antavat oman arvosanansa. Antamat arvosanat painotetaan ja niistä otetaan keskiarvo.
+Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.99), joten hän haluaa saada sen arvioitua. Pentti kirjautuu opinnäytetyöarviointijärjestelmään, ja lähettää työnsä. Työstä lähetetään kopiot jokaiselle työn arvioijalle, jotka käyvät työn läpi ja antavat oman arvosanansa. Antamat arvosanat painotetaan ja niistä otetaan keskiarvo.
 
 ## Sidosryhmät, asiakaspolku ja profiilikuvaukset
 
