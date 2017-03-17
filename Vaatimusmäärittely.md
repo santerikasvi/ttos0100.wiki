@@ -44,24 +44,44 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 
 [Profiilikuvaussivu.](Profiilikuvaukset)
 
+## Yleinen käyttötapaus
+
+![](https://github.com/santerikasvi/ttos0100/blob/master/img/Use_Case_Diagram.png?raw=true)
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Tunnus | Kuvaus | Vastuullinen |
-|:-------|--------|-------------:|
-| VAA001 | Järjestelmään täytyy pystyä kirjautumaan koulun/koululta saaduilla tunnuksilla | |
-| VAA002 | Eri tunnuksilla on eri käyttörajoitukset | |
-| VAA003 | Itselleen asetettuja töitä voidaan tarkastella | |
-| VAA004 |  | |
+| Tunnus | Kuvaus | Tyyppi |  Prioriteetti |
+|:-------|--------|--------|--------------:|
+| TV001 | Järjestelmään täytyy pystyä kirjautumaan koulun/koululta saaduilla tunnuksilla | Tekninen | Suuri |
+| TV002 | Eri tunnuksilla on eri käyttörajoitukset | Tekninen | Suuri |
+| TV003 | Itselleen asetettuja töitä voidaan tarkastella | Toteutus | Suuri |
+| TV004 | Arvoijiat voivat tarkastella heille asetettuja töitä | Toteutus | Suuri |
+| TV005 | Arvoijat voivat antaa oman arvosanansa töistä | Toteutus | Suuri |
+| TV006 | Arvoijien arvosanat painotetaan heidän "tärkeytensä" mukaan | Toteutus | Suuri |
+| TV007 | Arvosanoista luodaan lopullinen keskiarvo | Toteutus | Suuri |
+| TV008 | Jokainen työhön liittyvä voi tarkastella sen hetkistä arvosanatilannetta | Toteutus | Suuri |
+| TV009 | Työstä voidaan antaa palautetta | Toteutus | Suuri |
+| TV010 | Työ voidaan julkaista useammassa sallitussa tiedostomuodosa | Tekninen | Keskisuuri |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+
+| Tunnus | Kuvaus | Tyyppi | Prioriteetti |
+|:-------|--------|--------|-------------:|
+| ETV001 | Palvelun tulee toimia kaikissa moderneissa selaimissa | Tekninen | Suuri |
+| ETV002 | Palvelun front-endin tulee olla kevyt | Tekninen | Keskisuuri |
+| ETV003 | Palvelun ylläpidon sekä hostauksen tulisi sijaita Suomessa | Tekninen | Keskisuuri |
 
 ## Palvelu MockUp-prototyyppi
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
+
+* [Ominaisuus 001 - opinnäyteytön lähetys](/Ominaisuus001)
+* [Ominaisuus 002 - opinnäytetyön arviointi](/Ominaisuus002)
+* [Ominaisuus 003 - palautteen anto](/Ominaisuus003)
 
 ## Julkaisun suunnitelma
 
