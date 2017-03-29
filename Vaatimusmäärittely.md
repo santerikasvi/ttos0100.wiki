@@ -93,18 +93,10 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-* [Ominaisuus 001 - opinnäyteytön lähetys](/Ominaisuus001)
-* [Ominaisuus 002 - opinnäytetyön arviointi](/Ominaisuus002)
-* [Ominaisuus 003 - palautteen anto](/Ominaisuus003)
+* [Ominaisuus 001 - opinnäyteytön lähetys](Ominaisuus-1)
+* [Ominaisuus 002 - opinnäytetyön arviointi](Ominaisuus-2)
+* [Ominaisuus 003 - palautteen anto](Ominaisuus-3)
 
-# Testauksen vaatimukset (Testing requirements)
+# Testaus
 
-### Testattavuus
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-### Dokumentit, standardit ja lähteet
 
