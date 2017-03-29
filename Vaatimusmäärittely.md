@@ -38,15 +38,14 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 
 ## Sidosryhmät, asiakaspolku ja profiilikuvaukset
 
-[Sidosryhmä- ja asiakaspolkusivu.](Sidosryhmät-ja-asiakaspolku)
-
-[Profiilikuvaussivu.](Profiilikuvaukset)
+* [Sidosryhmä- ja asiakaspolkusivu](Sidosryhmät-ja-asiakaspolku)
+* [Profiilikuvaussivu](Profiilikuvaukset)
 
 ## Yleiset käyttötapaukset
 
-[Käyttötapaus 1.](Käyttötapaus-1)
+* [Käyttötapaus 1](Käyttötapaus-1)
 
-[Käyttötapaus 2.](Käyttötapaus-2)
+* [Käyttötapaus 2](Käyttötapaus-2)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset
 
