@@ -37,3 +37,13 @@ Heikki on ilkeä ihminen, joka haluaa vain pahaa muille.
 ### Ryhmä
 
 Ulkopuolinen haitantekijä.
+
+## Tommi Tietoturvajäbä
+
+![](https://github.com/santerikasvi/ttos0100/blob/master/img/Tietoturvaj%C3%A4b%C3%A4.png?raw=true)
+
+Tommi on erittäin innostunut tietoturvasta, ja rakastaa lukea kaikenlaista materiaalia aiheeseen liittyen.
+
+### Ryhmä
+
+Mahdollinen arvioija.
