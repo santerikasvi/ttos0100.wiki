@@ -8,7 +8,7 @@
 * [Palveluun liittyvät ei-toiminnalliset vaatimukset](#palveluun-liittyvät-ei-toiminnalliset-vaatimukset)
 * [MockUp-prototyyppi](#mockup-prototyyppi)
 * [Tärkeimmät tunnistetut ominaisuudet](#tärkeimmät-tunnistetut-ominaisuudet)
-* [Testaus](#testaus)
+* [Tunnistetut testaustapaukset](#tunnistetut-testaustapaukset)
 
 ## Johdatus
 
@@ -99,6 +99,6 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 * [Ominaisuus 002 - opinnäytetyön arviointi](Ominaisuus-2)
 * [Ominaisuus 003 - palautteen anto](Ominaisuus-3)
 
-## Testaus
+## Tunnistetus testaustapaukset
 
 
