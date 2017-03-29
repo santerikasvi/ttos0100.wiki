@@ -93,6 +93,8 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 
 ## MockUp-prototyyppi
 
+[FluidUI-projekti](https://www.fluidui.com/editor/live/livePreview/cF9vOUVHWnpXUWNGR0NjczNWYjNxWk9nRkVXN2RhY2JRbQ==)
+
 ## Tärkeimmät tunnistetut ominaisuudet
 
 * [Ominaisuus 001 - kirjautuminen sekä opinnäyteytön lähetys](Ominaisuus-1)
