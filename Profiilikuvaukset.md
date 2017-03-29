@@ -27,3 +27,13 @@ Aapo on 25-vuotias opiskelija JAMKissa. Hänen opiskelijatoverinsa ovat kirjoitt
 ### Ryhmä
 
 Mahdollinen vertaisarvioija.
+
+## Heikki Haitantekijä
+
+![](https://github.com/santerikasvi/ttos0100/blob/master/img/Haittatekij%C3%A4.png?raw=true)
+
+Heikki on ilkeä ihminen, joka haluaa vain pahaa muille.
+
+### Ryhmä
+
+Ulkopuolinen haitantekijä.
