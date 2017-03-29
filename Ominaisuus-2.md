@@ -7,7 +7,7 @@
 
 Arvoijat ovat vastaanottaneet järjestelmään lähetetyn työn ja alkavat arvioimaan sitä. He antavat arvosanan sekä mahdollista palautetta.
 
-### Ominaisuuteen liittyvät vaatimukset
+### Ominaisuuteen liittyvien vaatimusten tunnukset
 
 * TV0004
 * TV0005
@@ -15,7 +15,7 @@ Arvoijat ovat vastaanottaneet järjestelmään lähetetyn työn ja alkavat arvio
 * TV0007
 * TV0008
 
-### Ominaisuuteen liittyvä käyttötapaus
+### Ominaisuuteen liittyvät käyttötapaukset
 
 * [Käyttötapaus 1](Käyttötapaus-1)
 
