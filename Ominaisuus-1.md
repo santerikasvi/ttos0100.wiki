@@ -7,8 +7,6 @@
 
 Opiskelija lähettää opinnäytetyön arviointijärjestelmään.
 
-### Prototyyppi
-
 ### Ominaisuuteen liittyvät vaatimukset
 
 | Tunnus |
