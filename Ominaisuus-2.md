@@ -17,7 +17,7 @@ Arvoijat ovat vastaanottaneet järjestelmään lähetetyn työn ja alkavat arvio
 
 ### Ominaisuuteen liittyvä käyttötapaus
 
-* [Käyttötapaus 2](Käyttötapaus-2)
+* [Käyttötapaus 1](Käyttötapaus-1)
 
 ### Ominaisuuteen liittyvät testitapaukset
 
