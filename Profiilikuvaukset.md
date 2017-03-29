@@ -46,4 +46,4 @@ Tommi on erittäin innostunut tietoturvasta, ja rakastaa lukea kaikenlaista mate
 
 ### Ryhmä
 
-Mahdollinen arvioija.
+Mahdollinen ohjaaja.
