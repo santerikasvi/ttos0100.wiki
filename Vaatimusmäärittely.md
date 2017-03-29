@@ -89,6 +89,12 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 | SKV001 | Palvelun tulee käyttää mahdollisimman vähän "client-side" renderöintiä | Keskisuuri |
 | SKV002 | Tietokannan käytön tulee olla nopeaa | Keskisuuri |
 
+### Luotettavuusvaatimukset
+
+| Tunnus | Kuvaus | Prioriteetti |
+|:-------|--------|--------------|
+| LTV001 | Palvelinpuolen ajoittainen varmuuskopiointi ulkoiseen sijaintiin | Korkea |
+
 ## Palvelu MockUp-prototyyppi
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
