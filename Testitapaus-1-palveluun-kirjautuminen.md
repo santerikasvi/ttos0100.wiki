@@ -16,7 +16,7 @@ Tarkistetaan, että palveluun voidaan kirjautua oikeilla tunnuksilla.
 ### Relevanttia
 
 * Ominaisuudet: [Ominaisuus 1](Ominaisuus-1)
-* Vaatimustunnukset: TV003, TTV002
+* Vaatimustunnukset: TV003, TTV001
 * Käyttötapaukset: [Käyttötapaus 1](Käyttötapaus-1)
 
 ## Testi
