@@ -3,6 +3,7 @@
 * [Johdatus](#johdatus)
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät, asiakaspolku ja profiilikuvaukset](#sidosryhmät-asiakaspolku-ja-profiilikuvaukset)
+* [Tarttumapintakaavio](#tarttumapintakaavio)
 * [Yleiset käyttötapaukset](#yleiset-käyttötapaukset)
 * [Palveluun liittyvät toiminnalliset vaatimukset](#palveluun-liittyvät-toiminnalliset-vaatimukset)
 * [Palveluun liittyvät ei-toiminnalliset vaatimukset](#palveluun-liittyvät-ei-toiminnalliset-vaatimukset)
@@ -40,6 +41,10 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 
 * [Sidosryhmä- ja asiakaspolkusivu](Sidosryhmät-ja-asiakaspolku)
 * [Profiilikuvaussivu](Profiilikuvaukset)
+
+## Tarttumapintakaavio
+
+[Tarttumapintakaaviosivu](Tarttumapintakaavio)
 
 ## Yleiset käyttötapaukset
 
