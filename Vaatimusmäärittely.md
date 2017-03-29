@@ -69,11 +69,27 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-| Tunnus | Kuvaus | Tyyppi | Prioriteetti |
-|:-------|--------|--------|-------------:|
-| ETV001 | Palvelun tulee toimia kaikissa moderneissa selaimissa | Tekninen | Suuri |
-| ETV002 | Palvelun front-endin tulee olla kevyt | Tekninen | Keskisuuri |
-| ETV003 | Palvelun ylläpidon sekä hostauksen tulisi sijaita Suomessa | Tekninen | Keskisuuri |
+| Tunnus | Kuvaus | Prioriteetti |
+|:-------|--------|-------------:|
+| ETV001 | Palvelun tulee toimia kaikissa moderneissa selaimissa | Suuri |
+| ETV002 | Palvelun front-endin tulee olla kevyt | Keskisuuri |
+| ETV003 | Palvelun ylläpidon sekä hostauksen tulisi sijaita Suomessa | Keskisuuri |
+| ETV004 | Palvelun front-end toimii kaikenlaisilla näyttöresoluutioilla | Keskisuuri |
+| ETV005 | Palvelussa on saatavilla järjestelmänvalvojatunnuksia | Suuri |
+
+### Tietoturvavaatimukset
+
+| Tunnus | Kuvaus | Prioriteetti |
+|:-------|--------|-------------:|
+| TTV001 | Käyttäjätiedot ovat varmistetusti turvattuja | Korkea |
+| TTV002 | Käyttäjien lähettämät tiedostot skannataan haittaohjelmien varalta | Keskisuuri |
+
+### Suorituskykyvaatimukset
+
+| Tunnus | Kuvaus | Prioriteetti |
+|:-------|--------|-------------:|
+| SKV001 | Palvelun tulee käyttää mahdollisimman vähän "client-side" renderöintiä | Keskisuuri |
+| SKV002 | Tietokannan käytön tulee olla nopeaa | Keskisuuri |
 
 ## Palvelu MockUp-prototyyppi
 
