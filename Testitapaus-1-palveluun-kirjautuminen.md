@@ -28,16 +28,18 @@
 ### Testiaskeleet
 
 Onnistunut kirjautuminen
+
 | Askel | Odotettu tulos |
-|:------|---------------:|
+|-------|----------------|
 | Kirjoita tunnuksen nimi annettuun kenttään | |
 | Paina "Kirjaudu sisään"-nappulaa | Palvelu pyytää antamaan salasanan |
 | Kirjoita salasana annettuun kenttään | |
 | Paina "Kirjaudu sisään"-nappulaa | Palveluun kirjautuminen onnistuu. Palvelu avaa pääsivun |
 
 Epäonnistunut kirjautuminen
+
 | Askel | Odotettu tulos |
-|:------|---------------:|
+|-------|----------------|
 | Kirjoita tunnuksen nimi annettuun kenttään | |
 | Kirjoita väärä salasana annettuun kenttään | |
 | Paina "Kirjaudu sisään"-nappulaa | Palvelu antaa virheilmoituksen väärästä salasanasta |
