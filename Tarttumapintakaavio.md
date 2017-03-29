@@ -1,0 +1,1 @@
+![](https://github.com/santerikasvi/ttos0100/blob/master/img/Touchpoint.png?raw=true)
