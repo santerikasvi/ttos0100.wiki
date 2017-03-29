@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Arvoijat ovat vastaanottaneet järjestelmään lähetetyn työn ja alkavat arvioimaan sitä. He antavat arvosanan sekä mahdollista palautetta.
+Opiskelija lähettää opinnäytetyönsä järjestelmään ja jää odottamaan arviointia.
 
 ### Ominaisuuteen liittyvien vaatimusten tunnukset
 
