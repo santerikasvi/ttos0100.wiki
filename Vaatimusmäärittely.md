@@ -96,8 +96,8 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 ## Tärkeimmät tunnistetut ominaisuudet
 
 * [Ominaisuus 001 - kirjautuminen sekä opinnäyteytön lähetys](Ominaisuus-1)
-* [Ominaisuus 002 - opinnäytetyön arviointi](Ominaisuus-2)
-* [Ominaisuus 003 - palautteen anto](Ominaisuus-3)
+* [Ominaisuus 002 - opinnäytetyön arviointi opiskelijan näkökulmasta](Ominaisuus-2)
+* [Ominaisuus 003 - opinnäytetyön arviointi arvioijan näkökulmasta](Ominaisuus-3)
 
 ## Tunnistetut testitapaukset
 
