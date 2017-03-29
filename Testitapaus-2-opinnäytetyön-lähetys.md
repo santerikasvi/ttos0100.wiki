@@ -11,7 +11,6 @@
 
 ## Kuvaus ja tavoite
 
-* Tarkistetaan, että palveluun voidaan kirjautua oikeilla tunnuksilla
 * Tarkistetaan, että palveluun voidaan lähettää opinnäytetyö
 * Tarkistetaan, että palvelu hyväksyy opinnäytetyötiedoston
 
