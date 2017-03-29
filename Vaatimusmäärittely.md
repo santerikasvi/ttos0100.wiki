@@ -1,14 +1,14 @@
 ## Sisällysluettelo
 
-* [Johdatus](#Johdatus)
-* [Asiakastarina](#Asiakastarina)
-* [Sidosryhmät, asiakaspolku ja profiilikuvaukset](#Sidosryhmät-asiakaspolku-ja-profiilikuvaukset)
-* [Yleiset käyttötapaukset](#Yleiset-käyttötapaukset)
-* [Palveluun liittyvät toiminnalliset vaatimukset](#Palveluun-liittyvät-toiminnalliset-vaatimukset)
-* [Palveluun liittyvät ei-toiminnalliset vaatimukset](#Palveluun-liittyvät-ei-toiminnalliset-vaatimukset)
-* [MockUp-prototyyppi](#MockUp-prototyyppi)
-* [Tärkeimmät tunnistetut ominaisuudet](#Tärkeimmät-tunnistetut-ominaisuudet)
-* [Testaus](#Testaus)
+* [Johdatus](#johdatus)
+* [Asiakastarina](#asiakastarina)
+* [Sidosryhmät, asiakaspolku ja profiilikuvaukset](#sidosryhmät-asiakaspolku-ja-profiilikuvaukset)
+* [Yleiset käyttötapaukset](#yleiset-käyttötapaukset)
+* [Palveluun liittyvät toiminnalliset vaatimukset](#palveluun-liittyvät-toiminnalliset-vaatimukset)
+* [Palveluun liittyvät ei-toiminnalliset vaatimukset](#palveluun-liittyvät-ei-toiminnalliset-vaatimukset)
+* [MockUp-prototyyppi](#mockup-prototyyppi)
+* [Tärkeimmät tunnistetut ominaisuudet](#tärkeimmät-tunnistetut-ominaisuudet)
+* [Testaus](#testaus)
 
 ## Johdatus
 
