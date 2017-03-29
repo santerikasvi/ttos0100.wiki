@@ -21,4 +21,4 @@ Opiskelija kirjautuu järjestelmään ja lähettää opinnäytetyönsä.
 ### Ominaisuuteen liittyvät testitapaukset
 
 * [Testitapaus TST001: palveluun onnistunut kirjautuminen](Testitapaus-1-palveluun-kirjautuminen)
-* [Testitapaus TST002: palveluun epäonnistunut kirjautuminen](Testitapaus-2-palveluun-epäonnistunut-kirjautuminen)
+* [Testitapaus TST002: opinnäytetyön lähetys](Testitapaus-2-opinnäytetyön-lähetys)
