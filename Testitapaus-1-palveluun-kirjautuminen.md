@@ -11,7 +11,8 @@
 
 ## Kuvaus ja tavoite
 
-Tarkistetaan, että palveluun voidaan kirjautua oikeilla tunnuksilla.
+* Tarkistetaan, että palveluun voidaan kirjautua oikeilla tunnuksilla
+* Tarkistetaan, että palvelu ei salli vääriä tunnuksia
 
 ### Relevanttia
 
@@ -26,11 +27,20 @@ Tarkistetaan, että palveluun voidaan kirjautua oikeilla tunnuksilla.
 
 ### Testiaskeleet
 
+Onnistunut kirjautuminen
 | Askel | Odotettu tulos |
 |-------|----------------|
-| Kirjoita tunnuksen nimi annettuun kenttään | Palvelu pyytää antamaan salasanan |
+| Kirjoita tunnuksen nimi annettuun kenttään | |
+| Paina "Kirjaudu sisään"-nappulaa | Palvelu pyytää antamaan salasanan |
 | Kirjoita salasana annettuun kenttään | |
 | Paina "Kirjaudu sisään"-nappulaa | Palveluun kirjautuminen onnistuu. Palvelu avaa pääsivun |
+
+Epäonnistunut kirjautuminen
+| Askel | Odotettu tulos |
+|-------|----------------|
+| Kirjoita tunnuksen nimi annettuun kenttään | |
+| Kirjoita väärä salasana annettuun kenttään | |
+| Paina "Kirjaudu sisään"-nappulaa | Palvelu antaa virheilmoituksen väärästä salasanasta |
 
 ### Huomioitavaa
 
@@ -38,9 +48,10 @@ Tarkistetaan, että palveluun voidaan kirjautua oikeilla tunnuksilla.
 
 ### Testin lopputilanne
 
-* Palveluun on kirjauduttu testitunnuksella
+* Palveluun on kirjauduttu testitunnuksen oikealla salasanalla
 
 ### Onnistumiskriteerit
 
 * PASS: palveluun on kirjauduttu
 * PASS: palvelu pyysi salasanaa silloin kun sitä ei oltu annettu
+* PASS: palvelu ei sallinut kirjautumista väärällä salasanalla
