@@ -17,19 +17,29 @@
 ### Relevanttia
 
 * Ominaisuudet: [Ominaisuus 1](Ominaisuus-1)
-* Vaatimustunnukset: TV003, TTV002
-* Käyttötapaukset: [Käyttötapaus 1](Käyttötapaus-1)
+* Vaatimustunnukset: TV003, TV010
+* Käyttötapaukset: [Käyttötapaus 2](Käyttötapaus-2)
 
 ## Testi
 ### Alkutilanne
+* Palveluun on kirjauduttu opiskelijatunnuksilla
+* Palvelu on valmis vastaanottamaan opinnäytetyön
 
 ### Testiaskeleet
 
 | Askel | Odotettu tulos |
 |-------|----------------|
+| Lähetä tiedosto, jolla on väärä tiedostopäte järjestelmään | Järjestelmä ei hyväksy tiedostoa |
+| Lähetä tiedosto, jolla on sopiva tiedostopääte järjestelmään | Järjestelmä hyväksyy tiedoston |
 
 ### Huomioitavaa
 
+* Ei huomioitavaa
+
 ### Testin lopputilanne
 
+* Tiedosto on lähetetty järjestelmään
+
 ### Onnistumiskriteerit
+
+* PASS: tiedosto hyväksyttiin järjestelmään
