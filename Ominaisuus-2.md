@@ -21,5 +21,5 @@ Opiskelija lähettää opinnäytetyönsä järjestelmään ja jää odottamaan a
 
 ### Ominaisuuteen liittyvät testitapaukset
 
-* [Testitapaus: arvioinnin sekä palautteen tarkastelu](Testitapaus-3-arviointi-sekä-palaute)
-* [Testitapaus: painotetun arvosanan tarkastelu](Testitapaus-4-arvioinnin-painotus)
+* [Testitapaus TST003: arvioinnin sekä palautteen tarkastelu](Testitapaus-3-arviointi-sekä-palaute)
+* [Testitapaus TST004: painotetun arvosanan tarkastelu](Testitapaus-4-arvioinnin-painotus)
