@@ -44,7 +44,6 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 ## Yleiset käyttötapaukset
 
 * [Käyttötapaus 1](Käyttötapaus-1)
-
 * [Käyttötapaus 2](Käyttötapaus-2)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset
