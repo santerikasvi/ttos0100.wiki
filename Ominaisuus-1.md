@@ -9,10 +9,8 @@ Opiskelija lähettää opinnäytetyön arviointijärjestelmään.
 
 ### Ominaisuuteen liittyvät vaatimukset
 
-| Tunnus |
-|--------|
-| TV0003 |
-| TTV002 |
+* TV0003
+* TTV002
 
 ### Ominaisuuteen liittyvä käyttötapaus
 
