@@ -44,10 +44,6 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 
 [Profiilikuvaussivu.](Profiilikuvaukset)
 
-## Yleinen käyttötapaus
-
-![](https://github.com/santerikasvi/ttos0100/blob/master/img/Use_Case_Diagram.png?raw=true)
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
