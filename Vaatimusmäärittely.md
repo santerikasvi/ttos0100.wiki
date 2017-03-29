@@ -1,16 +1,14 @@
 ## Sisällysluettelo
 
-* [Asiakastarina](#asiakastarina)
-* [Sidosryhmät, asiakaspolku ja profiilikuvaukset](#sidosryhmät-asiakaspolku-ja-profiilikuvaukset)
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Johdatus](#Johdatus)
+* [Asiakastarina](#Asiakastarina)
+* [Sidosryhmät, asiakaspolku ja profiilikuvaukset](#Sidosryhmät-asiakaspolku-ja-profiilikuvaukset)
+* [Yleiset käyttötapaukset](#Yleiset-käyttötapaukset)
+* [Palveluun liittyvät toiminnalliset vaatimukset](#Palveluun-liittyvät-toiminnalliset-vaatimukset)
+* [Palveluun liittyvät ei-toiminnalliset vaatimukset](#Palveluun-liittyvät-ei-toiminnalliset-vaatimukset)
+* [MockUp-prototyyppi](#MockUp-prototyyppi)
+* [Tärkeimmät tunnistetut ominaisuudet](#Tärkeimmät-tunnistetut-ominaisuudet)
+* [Testaus](#Testaus)
 
 ## Johdatus
 
@@ -44,13 +42,13 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 
 [Profiilikuvaussivu.](Profiilikuvaukset)
 
-## Yleiset käyttötapaukset (General Use Cases)
+## Yleiset käyttötapaukset
 
 [Käyttötapaus 1.](Käyttötapaus-1)
 
 [Käyttötapaus 2.](Käyttötapaus-2)
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+## Palveluun liittyvät toiminnalliset vaatimukset
 
 | Tunnus | Kuvaus | Tyyppi |  Prioriteetti |
 |:-------|--------|--------|--------------:|
@@ -65,7 +63,7 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 | TV009 | Työstä voidaan antaa palautetta | Toteutus | Suuri |
 | TV010 | Työ voidaan julkaista useammassa sallitussa tiedostomuodosa | Tekninen | Keskisuuri |
 
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
 | Tunnus | Kuvaus | Prioriteetti |
 |:-------|--------|-------------:|
@@ -95,9 +93,9 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 |:-------|--------|--------------|
 | LTV001 | Palvelinpuolen ajoittainen varmuuskopiointi ulkoiseen sijaintiin | Korkea |
 
-## Palvelu MockUp-prototyyppi
+## MockUp-prototyyppi
 
-## Tärkeimmät tunnistetut ominaisuudet (Features)
+## Tärkeimmät tunnistetut ominaisuudet
 
 * [Ominaisuus 001 - opinnäyteytön lähetys](Ominaisuus-1)
 * [Ominaisuus 002 - opinnäytetyön arviointi](Ominaisuus-2)
