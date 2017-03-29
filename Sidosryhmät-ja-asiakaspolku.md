@@ -1,4 +1,4 @@
-Tähän dokumenttiin liittyy [profiilikuvaukset](/Profiilikuvaukset)
+Tähän dokumenttiin liittyy [profiilikuvaukset](Profiilikuvaukset)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
