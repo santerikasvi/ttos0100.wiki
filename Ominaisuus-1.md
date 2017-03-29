@@ -9,7 +9,7 @@ Opiskelija kirjautuu järjestelmään ja lähettää opinnäytetyönsä.
 
 ### Ominaisuuteen liittyvien vaatimusten tunnukset
 
-* TV001
+* TV0001
 * TV0003
 * TTV002
 
