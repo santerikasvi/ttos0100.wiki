@@ -47,3 +47,13 @@ Tommi on erittäin innostunut tietoturvasta, ja rakastaa lukea kaikenlaista mate
 ### Ryhmä
 
 Mahdollinen ohjaaja.
+
+## Pena
+
+![](https://github.com/santerikasvi/ttos0100/blob/master/img/Ohjaajahemmo.png?raw=true)
+
+Pena on vain Pena. Pena on ylpeä oikolukutaidostaan. Hän rakastaa etsiä muiden teksteistä kirjoitusvirheitä, sekä valittaa niistä erittäin ylimielisesti.
+
+### Ryhmä
+
+Mahdollinen ohjaaja.
