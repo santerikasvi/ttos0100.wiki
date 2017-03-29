@@ -30,7 +30,7 @@
 Onnistunut kirjautuminen
 | Askel | Odotettu tulos |
 |-------|----------------|
-| Kirjoita tunnuksen nimi annettuun kenttään | |
+| Kirjoita tunnuksen nimi annettuun kenttään | asd |
 | Paina "Kirjaudu sisään"-nappulaa | Palvelu pyytää antamaan salasanan |
 | Kirjoita salasana annettuun kenttään | |
 | Paina "Kirjaudu sisään"-nappulaa | Palveluun kirjautuminen onnistuu. Palvelu avaa pääsivun |
@@ -38,7 +38,7 @@ Onnistunut kirjautuminen
 Epäonnistunut kirjautuminen
 | Askel | Odotettu tulos |
 |-------|----------------|
-| Kirjoita tunnuksen nimi annettuun kenttään | |
+| Kirjoita tunnuksen nimi annettuun kenttään | asd |
 | Kirjoita väärä salasana annettuun kenttään | |
 | Paina "Kirjaudu sisään"-nappulaa | Palvelu antaa virheilmoituksen väärästä salasanasta |
 
