@@ -99,18 +99,6 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 * [Ominaisuus 002 - opinnäytetyön arviointi](/Ominaisuus002)
 * [Ominaisuus 003 - palautteen anto](/Ominaisuus003)
 
-## Julkaisun suunnitelma
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
 # Testauksen vaatimukset (Testing requirements)
 
 ### Testattavuus
