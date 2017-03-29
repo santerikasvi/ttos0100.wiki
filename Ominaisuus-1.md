@@ -17,3 +17,8 @@ Opiskelija lähettää opinnäytetyön arviointijärjestelmään.
 ### Ominaisuuteen liittyvä käyttötapaus
 
 [Käyttötapaus 1.](Käyttötapaus-1)
+
+### Ominaisuuteen liittyvät testitapaukset
+
+[Testitapaus: palveluun onnistunut kirjautuminen](#testitapaus-1)
+[Testitapaus: palveluun epäonnistunut kirjautuminen](#testitapaus-2)
