@@ -17,7 +17,7 @@
 ### Relevanttia
 
 * Ominaisuudet: [Ominaisuus 1](Ominaisuus-1)
-* Vaatimustunnukset: TV003, TTV001, SKV002
+* Vaatimustunnukset: 
 * Käyttötapaukset: [Käyttötapaus 1](Käyttötapaus-1)
 
 ## Testi
