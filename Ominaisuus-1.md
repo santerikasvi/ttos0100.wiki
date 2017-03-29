@@ -18,5 +18,5 @@ Opiskelija lähettää opinnäytetyön arviointijärjestelmään.
 
 ### Ominaisuuteen liittyvät testitapaukset
 
-* [Testitapaus: palveluun onnistunut kirjautuminen](testitapaus-1-palveluun-kirjautuminen)
-* [Testitapaus: palveluun epäonnistunut kirjautuminen](testitapaus-2-palveluun-epäonnistunut-kirjautuminen)
+* [Testitapaus TST001: palveluun onnistunut kirjautuminen](Testitapaus-1-palveluun-kirjautuminen)
+* [Testitapaus TST002: palveluun epäonnistunut kirjautuminen](Testitapaus-2-palveluun-epäonnistunut-kirjautuminen)
