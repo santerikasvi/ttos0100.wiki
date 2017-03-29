@@ -7,12 +7,12 @@
 
 Opiskelija lähettää opinnäytetyön arviointijärjestelmään.
 
-### Ominaisuuteen liittyvät vaatimukset
+### Ominaisuuteen liittyvien vaatimusten tunnukset
 
 * TV0003
 * TTV002
 
-### Ominaisuuteen liittyvä käyttötapaus
+### Ominaisuuteen liittyvät käyttötapaukset
 
 * [Käyttötapaus 1](Käyttötapaus-1)
 
