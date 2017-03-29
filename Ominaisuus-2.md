@@ -21,5 +21,5 @@ Arvoijat ovat vastaanottaneet järjestelmään lähetetyn työn ja alkavat arvio
 
 ### Ominaisuuteen liittyvät testitapaukset
 
-* [Testitapaus: opinnäytetyön lähetys](#testitapaus-3)
-* [Testitapaus: arvioinnin painotus](#testitapaus-4)
+* [Testitapaus: opinnäytetyön lähetys](#testitapaus-3-työn-lähetys)
+* [Testitapaus: arvioinnin painotus](#testitapaus-4-arvioinnin-painotus)
