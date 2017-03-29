@@ -110,3 +110,6 @@ Opiskelija Pentti on saanut opinnäytetyönsä miltei valmiiksi (esim. versio 0.
 
 * [TST001 - palveluun kirjautuminen](Testitapaus-1-palveluun-kirjautuminen)
 * [TST002 - opinnäytetyön lähetys](Testitapaus-2-opinnäytetyön-lähetys)
+* [TST003 - arvioinnin sekä palautteen tarkastelu](Testitapaus-3-arviointi-sekä-palaute)
+* [TST004 - painotetun arvosanan tarkastelu](Testitapaus-4-arvioinnin-painotus)
+* [TST005 - arvioinnin anto](Testitapaus-5-arvioinnin-anto)
