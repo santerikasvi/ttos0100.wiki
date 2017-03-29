@@ -14,7 +14,7 @@ Opiskelija lähettää opinnäytetyön arviointijärjestelmään.
 
 ### Ominaisuuteen liittyvä käyttötapaus
 
-* [Käyttötapaus 1.](Käyttötapaus-1)
+* [Käyttötapaus 1](Käyttötapaus-1)
 
 ### Ominaisuuteen liittyvät testitapaukset
 
